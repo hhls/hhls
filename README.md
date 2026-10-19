@@ -1,4 +1,4 @@
-<!-- Upload README.md and the assets/ folder to the main branch of hhls/hhls. -->
+<!-- Publish both README files and assets/ to the main branch of hhls/hhls. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hhls/hhls/main/assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hhls/hhls/main/assets/banner-light.svg">
@@ -6,9 +6,15 @@
 </picture>
 
 <p align="center">
+  <strong>简体中文</strong> · <a href="./README.en.md" lang="en">English</a>
+</p>
+
+<p align="center">
   <strong>分享好玩好用，让技术简化生活。</strong>
 </p>
 <p align="center">
+  <a href="https://halink.openqa.eu.org/">HALink</a>
+  &nbsp; / &nbsp;
   <a href="https://www.cnblogs.com/hhls1021/">Blog</a>
   &nbsp; / &nbsp;
   <a href="https://github.com/hhls?tab=repositories">Repositories</a>
@@ -16,21 +22,40 @@
   <a href="https://gist.github.com/hhls">Gists</a>
 </p>
 
-喜欢折腾网络工具、自动化测试和 Python 小工具。记录实践与踩坑，也分享那些真正用得上的东西。
+我是 Halen，目前独立开发 **[HALink](https://halink.openqa.eu.org/)**，一个 AI 接口自动化平台。希望把接口测试中的重复配置、人工核验和用例维护交给工具，让开发与测试更专注于业务验证。
+
+## Building / 正在构建
+
+### HALink · AI 接口自动化平台
+
+**Human + AI，人与 AI 协作。** 从业务场景搭建到回归执行，再到失败分析与用例维护，把接口自动化串成完整流程。
+
+| 环节 | HALink 能做什么 |
+| :--- | :--- |
+| 场景编排 | AI 辅助编排业务场景，减少重复配置 |
+| 执行验证 | 验证 HTTP 与 WebSocket 业务流程，核验数据库与缓存状态 |
+| 回归分析 | 多节点并行回归，结合步骤证据分析批次失败原因 |
+| 持续维护 | 接口变更后生成修复草稿，辅助更新用例 |
+
+支持私有部署与多节点横向扩展。
+
+**[了解 HALink ↗](https://halink.openqa.eu.org/)** · 欢迎交流接口自动化实践与使用反馈。
+
+除了 HALink，也折腾网络工具、Python 小工具与 Homelab，记录实践与踩坑。
 
 ## Focus / 探索方向
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 &nbsp; Networking</h3>
-      <p>折腾代理工具链与 DNS，让网络体验更稳定、更可控。</p>
-      <p><code>sing-box</code> <code>Hysteria2</code> <code>Stash</code></p>
+      <h3>01 &nbsp; AI &amp; Automation</h3>
+      <p>持续打磨 HALink，探索 AI 与接口自动化测试的协作方式。</p>
+      <p><code>HALink</code> <code>AI</code> <code>API Testing</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 &nbsp; Automation</h3>
-      <p>探索自动化测试平台与实用脚本，把重复操作交给程序。</p>
-      <p><code>Testing</code> <code>Scripting</code> <code>Tooling</code></p>
+      <h3>02 &nbsp; Networking</h3>
+      <p>折腾代理工具链与 DNS，让网络体验更稳定、更可控。</p>
+      <p><code>sing-box</code> <code>Hysteria2</code> <code>Stash</code></p>
     </td>
   </tr>
   <tr>
