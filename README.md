@@ -8,7 +8,7 @@
 
 **简体中文** · [English](README.en.md)
 
-[HALink](https://halink.openqa.eu.org/) · [Blog](https://www.cnblogs.com/hhls1021/) · [Repositories](https://github.com/hhls?tab=repositories) · [Gists](https://gist.github.com/hhls)
+[HALink](https://halink.openqa.eu.org/) · [Repositories](https://github.com/hhls?tab=repositories) · [Gists](https://gist.github.com/hhls)
 
 ![API Testing](https://img.shields.io/badge/API_Testing-0F766E?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -84,17 +84,6 @@ flowchart LR
 - **Networking** — 折腾代理工具链与 DNS，让网络体验更稳定、更可控。
 - **Python & Quant** — 用 Python 探索量化研究，编写解决实际问题的小工具。
 - **Homelab** — 记录 NAS、虚拟化与家庭网络的搭建、配置和使用心得。
-
-## ✍️ 实践记录
-
-写下走过的弯路，也留下可以复用的方法。
-
-| 文章 | 主题 |
-| --- | --- |
-| [网络是怎样连接的？](https://www.cnblogs.com/hhls1021/p/wang-luo-shi-zen-yang-lian-jie-de.html) | 网络原理 |
-| [ESXi 挂载连接移动硬盘或 U 盘](https://www.cnblogs.com/hhls1021/p/esxi-gua-zai-lian-jie-yi-dong-ying-pan-huo-u-pan.html) | 虚拟化实践 |
-
-[更多技术笔记 ↗](https://www.cnblogs.com/hhls1021/) · [数据结构与算法实验 ↗](https://github.com/hhls/experimental-report)
 
 ---
 
