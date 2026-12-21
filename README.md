@@ -96,13 +96,6 @@ flowchart LR
 
 [更多技术笔记 ↗](https://www.cnblogs.com/hhls1021/) · [数据结构与算法实验 ↗](https://github.com/hhls/experimental-report)
 
-<details>
-<summary>🖥️ <code>$ ./halen --easter-egg</code>（点开有彩蛋）</summary>
-
-<img src="assets/terminal.svg" alt="halen terminal easter egg" width="100%" />
-
-</details>
-
 ---
 
 <div align="center">
