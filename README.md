@@ -2,8 +2,6 @@
 
 <img src="assets/banner-light.svg" alt="Halen — Make useful things. Keep life simple." width="100%" />
 
-# Halen
-
 ### Test Engineer · API Automation Builder
 
 **让接口测试少一点重复配置，多一点业务验证。**
