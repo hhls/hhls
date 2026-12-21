@@ -99,17 +99,7 @@ Lessons learned and approaches worth reusing. The articles below are in Chinese.
 <details>
 <summary>🖥️ <code>$ ./halen --easter-egg</code> (click me)</summary>
 
-```console
-$ whoami
-halen — test engineer, bug hunter
-
-$ curl -s https://halink.openqa.eu.org/health
-{"status": "ok", "coffee": "required"}
-
-$ pytest tests/life -q
-....................  [100%]
-20 passed in 0.42s — ship it 🚀
-```
+<img src="assets/terminal.svg" alt="halen terminal easter egg" width="100%" />
 
 </details>
 
