@@ -1,94 +1,107 @@
-<!-- Publish both README files and assets/ to the main branch of hhls/hhls. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hhls/hhls/main/assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hhls/hhls/main/assets/banner-light.svg">
-  <img alt="Halen — Make useful things. Keep life simple." src="https://raw.githubusercontent.com/hhls/hhls/main/assets/banner-light.svg" width="100%">
-</picture>
+<div align="center">
 
-<p align="center">
-  <a href="./README.md" lang="zh-CN">简体中文</a> · <strong>English</strong>
-</p>
+<img src="assets/banner-light.svg" alt="Halen — Make useful things. Keep life simple." width="100%" />
 
-<p align="center">
-  <strong>Sharing useful things. Making life simpler with technology.</strong>
-</p>
-<p align="center">
-  <a href="https://halink.openqa.eu.org/">HALink</a>
-  &nbsp; / &nbsp;
-  <a href="https://www.cnblogs.com/hhls1021/">Blog</a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/hhls?tab=repositories">Repositories</a>
-  &nbsp; / &nbsp;
-  <a href="https://gist.github.com/hhls">Gists</a>
-</p>
+# Halen
 
-I'm Halen, the independent developer behind **[HALink](https://halink.openqa.eu.org/)**, an AI-assisted API automation platform. I'm building tools to reduce repetitive test setup, manual checks, and test maintenance, so developers and testers can focus on validating business behavior.
+### Test Engineer · API Automation Builder
 
-## What I'm building
+**Less repetitive test setup. More business validation.**
 
-### HALink · AI-assisted API automation
+[简体中文](README.md) · **English**
 
-**Human + AI, working together.** Connecting business scenario design, regression runs, failure analysis, and test maintenance in one API automation workflow.
+[HALink](https://halink.openqa.eu.org/) · [Blog](https://www.cnblogs.com/hhls1021/) · [Repositories](https://github.com/hhls?tab=repositories) · [Gists](https://gist.github.com/hhls)
+
+![API Testing](https://img.shields.io/badge/API_Testing-0F766E?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+</div>
+
+```yaml
+name: Halen
+role: Test Engineer
+focus:
+  - API automation
+  - Business-scenario regression
+  - Failure analysis with evidence
+building: HALink — AI-assisted API automation platform
+motto: Make useful things. Keep life simple.
+```
+
+## 🧪 What I do
+
+I'm Halen, a test engineer and the independent developer behind **[HALink](https://halink.openqa.eu.org/)**, an AI-assisted API automation platform.
+
+The goal is not simply to write more test cases. It is to let tools handle the most time-consuming parts of API testing — repetitive setup, manual checks, regression runs, failure investigation, and test maintenance — so developers and testers can focus on what matters: **validating business behavior**.
+
+## 🚀 HALink · AI-assisted API automation
+
+> **Human + AI, working together.**  
+> Connecting business scenario design, regression runs, failure analysis, and test maintenance in one API automation workflow.
+
+```mermaid
+flowchart LR
+    A["Scenario design"] --> B["HTTP / WebSocket execution"]
+    B --> C["Database & cache checks"]
+    C --> D["Parallel regression"]
+    D --> E["Step-level evidence"]
+    E --> F["Maintenance & draft fixes"]
+    F -.-> A
+```
 
 | Stage | What HALink helps with |
-| :--- | :--- |
-| Scenario design | Use AI to compose business scenarios and reduce repetitive setup |
-| Execution & validation | Test HTTP and WebSocket workflows, including database and cache state checks |
-| Regression analysis | Run regressions in parallel across nodes and analyze batch failures using step-level evidence |
-| Test maintenance | Generate draft fixes after API changes to help update tests |
+| --- | --- |
+| **Scenario design** | Use AI to compose business scenarios and reduce repetitive setup |
+| **Execution & validation** | Test HTTP and WebSocket workflows, including database and cache state checks |
+| **Regression analysis** | Run regressions in parallel across nodes and analyze batch failures using step-level evidence |
+| **Test maintenance** | Generate draft fixes after API changes to help update tests |
 
 Supports private deployment and horizontal scaling across multiple nodes.
 
 **[Explore HALink ↗](https://halink.openqa.eu.org/)** · Feedback and conversations about API automation are welcome.
 
-Beyond HALink, I tinker with networking tools, Python utilities, and my homelab, sharing what works and what I learn along the way.
+## ✅ How I think about testing
 
-## Areas of interest
+- **Evidence first** — a failure should point to the step, request, and state, not just say “the test failed”.
+- **Business flows over isolated endpoints** — a `200 OK` does not mean the business flow actually works.
+- **Regression must be repeatable** — stable, parallel reruns are what make results trustworthy.
+- **Tests must be maintainable** — APIs change; test assets should not need a rewrite every time.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 &nbsp; AI &amp; Automation</h3>
-      <p>Building HALink and exploring how AI can help with automated API testing.</p>
-      <p><code>HALink</code> <code>AI</code> <code>API Testing</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 &nbsp; Networking</h3>
-      <p>Tinkering with proxy tools and DNS for more reliable, controllable networking.</p>
-      <p><code>sing-box</code> <code>Hysteria2</code> <code>Stash</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 &nbsp; Python &amp; Quant</h3>
-      <p>Exploring quantitative research with Python and building practical utilities.</p>
-      <p><code>Python</code> <code>Quant</code> <code>Data</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 &nbsp; Homelab</h3>
-      <p>Documenting hands-on experience with NAS, virtualization, and home networking.</p>
-      <p><code>ESXi</code> <code>NAS</code> <code>Networking</code></p>
-    </td>
-  </tr>
-</table>
+## 🛠️ Toolbox
 
-## Notes & writing
+| Area | Tools & technologies |
+| --- | --- |
+| **Testing & automation** | API Testing · HTTP / WebSocket · Scenario design · Parallel regression · Failure analysis |
+| **Languages** | Python · Java · Shell |
+| **Engineering & deployment** | Docker · Linux · Git · Private deployment · Multi-node scaling |
+| **Networking & homelab** | sing-box · Hysteria2 · Stash · DNS · ESXi · NAS |
+
+## 🔭 Areas of interest
+
+- **AI & Automation** — Building HALink and exploring how AI can help with automated API testing.
+- **Networking** — Tinkering with proxy tools and DNS for more reliable, controllable networking.
+- **Python & Quant** — Exploring quantitative research with Python and building practical utilities.
+- **Homelab** — Documenting hands-on experience with NAS, virtualization, and home networking.
+
+## ✍️ Notes & writing
 
 Lessons learned and approaches worth reusing. The articles below are in Chinese.
 
 | Article | Topic |
-| :--- | :--- |
+| --- | --- |
 | [How networks connect](https://www.cnblogs.com/hhls1021/p/wang-luo-shi-zen-yang-lian-jie-de.html) | Networking fundamentals |
 | [Mounting an external drive or USB drive in ESXi](https://www.cnblogs.com/hhls1021/p/esxi-gua-zai-lian-jie-yi-dong-ying-pan-huo-u-pan.html) | Virtualization |
 
-<p>
-  <a href="https://www.cnblogs.com/hhls1021/">More technical notes (Chinese) ↗</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/hhls/experimental-report">Data structures & algorithms experiments ↗</a>
-</p>
+[More technical notes (Chinese) ↗](https://www.cnblogs.com/hhls1021/) · [Data structures & algorithms experiments ↗](https://github.com/hhls/experimental-report)
 
 ---
 
-<p align="center">
-  <sub>Build a little. Learn a little. Share a little.</sub>
-</p>
+<div align="center">
+
+**Build a little. Test a little. Share a little.**
+
+</div>
