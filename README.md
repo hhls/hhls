@@ -93,4 +93,3 @@ flowchart LR
 **Build a little. Test a little. Share a little.**
 
 </div>
-[![License: 
