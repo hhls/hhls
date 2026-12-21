@@ -96,13 +96,6 @@ Lessons learned and approaches worth reusing. The articles below are in Chinese.
 
 [More technical notes (Chinese) ↗](https://www.cnblogs.com/hhls1021/) · [Data structures & algorithms experiments ↗](https://github.com/hhls/experimental-report)
 
-<details>
-<summary>🖥️ <code>$ ./halen --easter-egg</code> (click me)</summary>
-
-<img src="assets/terminal.svg" alt="halen terminal easter egg" width="100%" />
-
-</details>
-
 ---
 
 <div align="center">
