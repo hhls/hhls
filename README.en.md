@@ -96,6 +96,23 @@ Lessons learned and approaches worth reusing. The articles below are in Chinese.
 
 [More technical notes (Chinese) ↗](https://www.cnblogs.com/hhls1021/) · [Data structures & algorithms experiments ↗](https://github.com/hhls/experimental-report)
 
+<details>
+<summary>🖥️ <code>$ ./halen --easter-egg</code> (click me)</summary>
+
+```console
+$ whoami
+halen — test engineer, bug hunter
+
+$ curl -s https://halink.openqa.eu.org/health
+{"status": "ok", "coffee": "required"}
+
+$ pytest tests/life -q
+....................  [100%]
+20 passed in 0.42s — ship it 🚀
+```
+
+</details>
+
 ---
 
 <div align="center">
