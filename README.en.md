@@ -8,7 +8,7 @@
 
 [简体中文](README.md) · **English**
 
-[HALink](https://halink.openqa.eu.org/) · [Blog](https://www.cnblogs.com/hhls1021/) · [Repositories](https://github.com/hhls?tab=repositories) · [Gists](https://gist.github.com/hhls)
+[HALink](https://halink.openqa.eu.org/) · [Repositories](https://github.com/hhls?tab=repositories) · [Gists](https://gist.github.com/hhls)
 
 ![API Testing](https://img.shields.io/badge/API_Testing-0F766E?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -84,17 +84,6 @@ Supports private deployment and horizontal scaling across multiple nodes.
 - **Networking** — Tinkering with proxy tools and DNS for more reliable, controllable networking.
 - **Python & Quant** — Exploring quantitative research with Python and building practical utilities.
 - **Homelab** — Documenting hands-on experience with NAS, virtualization, and home networking.
-
-## ✍️ Notes & writing
-
-Lessons learned and approaches worth reusing. The articles below are in Chinese.
-
-| Article | Topic |
-| --- | --- |
-| [How networks connect](https://www.cnblogs.com/hhls1021/p/wang-luo-shi-zen-yang-lian-jie-de.html) | Networking fundamentals |
-| [Mounting an external drive or USB drive in ESXi](https://www.cnblogs.com/hhls1021/p/esxi-gua-zai-lian-jie-yi-dong-ying-pan-huo-u-pan.html) | Virtualization |
-
-[More technical notes (Chinese) ↗](https://www.cnblogs.com/hhls1021/) · [Data structures & algorithms experiments ↗](https://github.com/hhls/experimental-report)
 
 ---
 
