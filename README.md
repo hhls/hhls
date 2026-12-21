@@ -99,17 +99,7 @@ flowchart LR
 <details>
 <summary>🖥️ <code>$ ./halen --easter-egg</code>（点开有彩蛋）</summary>
 
-```console
-$ whoami
-halen — test engineer, bug hunter
-
-$ curl -s https://halink.openqa.eu.org/health
-{"status": "ok", "coffee": "required"}
-
-$ pytest tests/life -q
-....................  [100%]
-20 passed in 0.42s — ship it 🚀
-```
+<img src="assets/terminal.svg" alt="halen terminal easter egg" width="100%" />
 
 </details>
 
